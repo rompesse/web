@@ -2,32 +2,55 @@
 <html lang="uk">
 <head>
     <meta charset="UTF-8"/>
-    <meta name="viewport" content="width=device-width, initital-scale=1.0"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Лабораторна 8 - Головна</title>
     <meta name="description" content="Головна сторінка навчального лендінгу: новини, послуги, переваги."/>
-    <title>Лабораторна 6 - Головна</title>
-    <link rel="icon" href="assets/images/favicon-16x16.png"/>  <script type="module" crossorigin src="/assets/main-DfHTqYuq.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/main-CsQzSK-t.css">
+    <link rel="icon" href="/favicon.ico"/>
+  <script type="module" crossorigin src="/assets/main-DNTA5_0I.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/main-DlmfILVs.css">
 </head>
-<body>
+<body data-page="index">
 <div class="layout">
     <header class="header">
-        <h1 class="header__title">Лабораторна № 6</h1>
-        <nav class="nav">
-            <a href="index.html" class="nav__link">Головна</a>
-            <a href="about.html" class="nav__link">Про нас</a>
-            <a href="contacts.html" class="nav__link nav__link--cta">Контакти</a>
-        </nav>
+        <h1 class="header__title">Лабораторна № 8</h1>
+        <div class="flex justify-between border border-solid border-[color:var(--border)] space-x-6">
+            <nav class="nav">
+                <a href="/index.html" class="nav__link">Головна</a>
+                <a href="/about.html" class="nav__link">Про нас</a>
+                <a href="/contacts.html" class="nav__link">Контакти</a>
+            </nav>
+            <button id="theme-toggle"
+                    class="
+                            p-2 rounded-full
+                            bg-[color:var(--surface)] hover:bg-[color:var(--surface-alt)]
+                            text-[color:var(--text)] hover:text-[color:var(--accent)]
+                            transition duration-300 ease-in-out
+                            focus:outline-none focus:ring-2 focus:ring-[color:var(--accent)]
+                            cursor-pointer
+                        "
+                    type="button"
+                    aria-label="Переключити тему">
+    
+                <svg id="sun-icon" class="h-8 w-8 block dark:hidden" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16.5 12a4.5 4.5 0 11-9 0 4.5 4.5 0 019 0z" />
+                </svg>
+    
+                <svg id="moon-icon" class="h-8 w-8 hidden dark:block" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.585.732-3.755A9.726 9.726 0 002.25 12c0 5.385 4.365 9.75 9.75 9.75s9.75-4.365 9.75-9.75c0-.85-.147-1.67-.418-2.438z" />
+                </svg>
+            </button>
+        </div>
     </header>    <aside class="sidenav">
-        <section class="sidebar sidebar__links" aria-label="Корисні посилання">
+        <section class="sidebar sidebar--links" aria-label="Корисні посилання">
             <h3 class="sidebar__title">Корисні посилання</h3>
             <ul class="sidebar__list">
                 <li class="sidebar__item">
-                    <a href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer" class="sidebar__link">MDN Web Docs</a>
+                    <a class="sidebar__link" href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">MDN Web Docs</a>
                 </li>
             </ul>
         </section>
     
-        <section class="sidebar sidebar--values" aria-label="Цінності"> 
+        <section class="sidebar sidebar--values" aria-label="Цінності">
             <h3 class="sidebar__title">Цінності</h3>
             <ul class="sidebar__list">
                 <li class="sidebar__item">Якість коду та прозорість</li>
@@ -48,34 +71,34 @@
         <section class="news">
             <h2 class="news__title">Останні новини</h2>
             <div class="news__list">
-                <article class="news-card">
+                <article class="card">
                     <figure class="news-card__media media">
                         <picture>
-                            <source type="image/avif" srcset="/assets/placeholder-Bgm7Yzqd.avif">
-                            <source type="image/webp" srcset="/assets/placeholder-BA_11XQh.webp">
+                            <source type="image/avif" srcset="/assets/images/placeholder.avif">
+                            <source type="image/webp" srcset="/assets/images/placeholder.webp">
                             <img 
                                 class="media__img" 
-                                src="assets/images/placeholder.jpg" 
+                                src="/assets/images/placeholder.jpg" 
                                 alt="Фото зі студентського заходу"
                                 width="640" height="360"
                                 loading="lazy" decoding="async"/>
                         </picture>
                     </figure>
-                    <h3 class="news-card__title">Старт навчального веб-проєкту</h3>
-                    <p class="news-card__excerpt">Група розпочала роботу над веб-проєктом, який охопить HTML, CSS, JS та React...</p>
-                    <div class="news-card__meta">
-                        <time class="news-card__date" datetime="2026-09-10">10 вер 2026</time>
-                        <a href="#" class="news-card__btn">Читати далі</a>
+                    <h3 class="news-card__title text-[1.1rem] leading-tight">Старт навчального веб-проєкту</h3>
+                    <p class="news-card__excerpt text-[color:var(--fg-muted)]">Група розпочала роботу над веб-проєктом, який охопить HTML, CSS, JS та React...</p>
+                    <div class="card__meta bg-white dark:bg-[color-mix(in_srgb,var(--surface)_92%,#fff_8%)]">
+                        <time class="news-card__date text-[color:var(--fg-muted)] text-[.95rem]" datetime="2026-09-10">10 вер 2026</time>
+                        <a href="#" class="btn-brand">Читати далі</a>
                     </div>
                 </article>
                 <article class="news-card">
                     <figure class="news-card__media media">
                         <picture>
-                            <source type="image/avif" srcset="/assets/placeholder-Bgm7Yzqd.avif">
-                            <source type="image/webp" srcset="/assets/placeholder-BA_11XQh.webp">
+                            <source type="image/avif" srcset="/assets/images/placeholder.avif">
+                            <source type="image/webp" srcset="/assets/images/placeholder.webp">
                             <img 
                                 class="media__img" 
-                                src="assets/images/placeholder.jpg" 
+                                src="/assets/images/placeholder.jpg" 
                                 alt="Демонстрація лейаутів на уроці" 
                                 width="640" height="360"
                                 loading="lazy" decoding="async"/>
@@ -91,11 +114,11 @@
                 <article class="news-card">
                     <figure class="news-card__media media">
                         <picture>
-                            <source type="image/avif" srcset="/assets/placeholder-Bgm7Yzqd.avif">
-                            <source type="image/webp" srcset="/assets/placeholder-BA_11XQh.webp">
+                            <source type="image/avif" srcset="/assets/images/placeholder.avif">
+                            <source type="image/webp" srcset="/assets/images/placeholder.webp">
                             <img 
                                 class="media__img" 
-                                src="assets/images/placeholder.jpg" 
+                                src="/assets/images/placeholder.jpg" 
                                 alt="React" 
                                 width="640" height="360"
                                 loading="lazy" decoding="async"/>
@@ -113,18 +136,19 @@
     </main>
     <footer class="footer">
         <div class="footer__inner">
-            <p class="footer__text">© 2026 Група <span class="footer__group-name">6.1214-2</span></p>
+            <p class="footer__text">© 2025 Група <span class="footer__group-name">6.1214-2</span></p>
+    
     
             <address class="footer__contacts" aria-label="Наші контакти">
                 <h3 class="footer__contacts-title">Наші контакти</h3>
                 <ul class="footer__contacts-list">
                     <li class="footer__contacts-item">
                         <span class="footer__label">Email:</span>
-                        <a class="footer__link" href="mailto:isharoma97@gmail.com">isharoma97@gmail.com</a>
+                        <a class="footer__link" href="mailto:team@example.com">isharoma97@gmail.com</a>
                     </li>
                     <li class="footer__contacts-item">
                         <span class="footer__label">Телефон:</span>
-                        <a class="footer__link" href="tel:+380973956428">+38 (097) 395-64-28</a>
+                        <a class="footer__link" href="tel:+380501112233">+38 (050) 111-22-33</a>
                     </li>
                     <li class="footer__contacts-item">
                         <span class="footer__label">Адреса:</span>
@@ -136,3 +160,4 @@
     </footer></div>
 </body>
 </html>
+

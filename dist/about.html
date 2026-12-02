@@ -2,32 +2,55 @@
 <html lang="uk">
 <head>
     <meta charset="UTF-8"/>
-    <meta name="viewport" content="width=device-width, initital-scale=1.0"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Лабораторна 8 - Про нас</title>
     <meta name="description" content="Головна сторінка навчального лендінгу: новини, послуги, переваги."/>
-    <title>Лабораторна 6 - Про нас</title>
-    <link rel="icon" href="assets/images/favicon-16x16.png"/>  <script type="module" crossorigin src="/assets/main-DfHTqYuq.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/main-CsQzSK-t.css">
+    <link rel="icon" href="/favicon.ico"/>
+  <script type="module" crossorigin src="/assets/main-DNTA5_0I.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/main-DlmfILVs.css">
 </head>
-<body>
+<body data-page="about">
 <div class="layout">
     <header class="header">
-        <h1 class="header__title">Лабораторна № 6</h1>
-        <nav class="nav">
-            <a href="index.html" class="nav__link">Головна</a>
-            <a href="about.html" class="nav__link">Про нас</a>
-            <a href="contacts.html" class="nav__link nav__link--cta">Контакти</a>
-        </nav>
+        <h1 class="header__title">Лабораторна № 8</h1>
+        <div class="flex justify-between border border-solid border-[color:var(--border)] space-x-6">
+            <nav class="nav">
+                <a href="/index.html" class="nav__link">Головна</a>
+                <a href="/about.html" class="nav__link">Про нас</a>
+                <a href="/contacts.html" class="nav__link">Контакти</a>
+            </nav>
+            <button id="theme-toggle"
+                    class="
+                            p-2 rounded-full
+                            bg-[color:var(--surface)] hover:bg-[color:var(--surface-alt)]
+                            text-[color:var(--text)] hover:text-[color:var(--accent)]
+                            transition duration-300 ease-in-out
+                            focus:outline-none focus:ring-2 focus:ring-[color:var(--accent)]
+                            cursor-pointer
+                        "
+                    type="button"
+                    aria-label="Переключити тему">
+    
+                <svg id="sun-icon" class="h-8 w-8 block dark:hidden" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16.5 12a4.5 4.5 0 11-9 0 4.5 4.5 0 019 0z" />
+                </svg>
+    
+                <svg id="moon-icon" class="h-8 w-8 hidden dark:block" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.585.732-3.755A9.726 9.726 0 002.25 12c0 5.385 4.365 9.75 9.75 9.75s9.75-4.365 9.75-9.75c0-.85-.147-1.67-.418-2.438z" />
+                </svg>
+            </button>
+        </div>
     </header>    <aside class="sidenav">
-        <section class="sidebar sidebar__links" aria-label="Корисні посилання">
+        <section class="sidebar sidebar--links" aria-label="Корисні посилання">
             <h3 class="sidebar__title">Корисні посилання</h3>
             <ul class="sidebar__list">
                 <li class="sidebar__item">
-                    <a href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer" class="sidebar__link">MDN Web Docs</a>
+                    <a class="sidebar__link" href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">MDN Web Docs</a>
                 </li>
             </ul>
         </section>
     
-        <section class="sidebar sidebar--values" aria-label="Цінності"> 
+        <section class="sidebar sidebar--values" aria-label="Цінності">
             <h3 class="sidebar__title">Цінності</h3>
             <ul class="sidebar__list">
                 <li class="sidebar__item">Якість коду та прозорість</li>
@@ -45,34 +68,38 @@
             </ul>
         </section>
     </aside>    <main class="main">
-        <article class="about-article">
-            <h2 class="about-article__title">Про нашу команду</h2>
-            <p class="about-article__text">Ми - команда студентів, що створює навчальний веб-проєкт у межах курсу "Веб-програмування (1 семестр)."</p>
-        </article>
+        <section class="team">
+          <h2 class="team__title">Наша команда</h2>
         
-        <section aria-labelledby="skills-title" class="skills">
-            <h3 id="skills__title">Наші навички</h3>
-            <ul class="skills__list">
-                <li class="skills_item">HTML, семантика, доступність</li>
-                <li class="skills_item">CSS, адаптивна верстка</li>
-                <li class="skills_item">JavaScript, робота з DOM</li>
-            </ul>
+          <div class="team__list"></div>
+        
+          <template id="employee-card-tpl">
+            <article class="card employee-card">
+              <img class="employee-card__photo" alt="" width="320" height="240" loading="lazy">
+              <div class="employee-card__body">
+                <h3 class="employee-card__name"></h3>
+                <p class="employee-card__role"></p>
+                <a class="btn-brand employee-card__cta" href="#" target="_blank" rel="noopener">Профіль</a>
+              </div>
+            </article>
+          </template>
         </section>
     </main>
     <footer class="footer">
         <div class="footer__inner">
-            <p class="footer__text">© 2026 Група <span class="footer__group-name">6.1214-2</span></p>
+            <p class="footer__text">© 2025 Група <span class="footer__group-name">6.1214-2</span></p>
+    
     
             <address class="footer__contacts" aria-label="Наші контакти">
                 <h3 class="footer__contacts-title">Наші контакти</h3>
                 <ul class="footer__contacts-list">
                     <li class="footer__contacts-item">
                         <span class="footer__label">Email:</span>
-                        <a class="footer__link" href="mailto:isharoma97@gmail.com">isharoma97@gmail.com</a>
+                        <a class="footer__link" href="mailto:team@example.com">isharoma97@gmail.com</a>
                     </li>
                     <li class="footer__contacts-item">
                         <span class="footer__label">Телефон:</span>
-                        <a class="footer__link" href="tel:+380973956428">+38 (097) 395-64-28</a>
+                        <a class="footer__link" href="tel:+380501112233">+38 (050) 111-22-33</a>
                     </li>
                     <li class="footer__contacts-item">
                         <span class="footer__label">Адреса:</span>
@@ -84,3 +111,4 @@
     </footer></div>
 </body>
 </html>
+

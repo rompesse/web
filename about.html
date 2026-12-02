@@ -1,15 +1,18 @@
-{{#> layout pageTitle="Про нас" studentGroup="6.1214-2" studentEmail="isharoma97@gmail.com"}}
-<article class="about-article">
-    <h2 class="about-article__title">Про нашу команду</h2>
-    <p class="about-article__text">Ми - команда студентів, що створює навчальний веб-проєкт у межах курсу "Веб-програмування (1 семестр)."</p>
-</article>
+{{#> layout pageTitle="Про нас" studentGroup="6.1214-2" studentEmail="isharoma97@gmail.com" pageCode = "about"}}
+<section class="team">
+  <h2 class="team__title">Наша команда</h2>
 
-<section aria-labelledby="skills-title" class="skills">
-    <h3 id="skills__title">Наші навички</h3>
-    <ul class="skills__list">
-        <li class="skills_item">HTML, семантика, доступність</li>
-        <li class="skills_item">CSS, адаптивна верстка</li>
-        <li class="skills_item">JavaScript, робота з DOM</li>
-    </ul>
+  <div class="team__list"></div>
+
+  <template id="employee-card-tpl">
+    <article class="card employee-card">
+      <img class="employee-card__photo" alt="" width="320" height="240" loading="lazy">
+      <div class="employee-card__body">
+        <h3 class="employee-card__name"></h3>
+        <p class="employee-card__role"></p>
+        <a class="btn-brand employee-card__cta" href="#" target="_blank" rel="noopener">Профіль</a>
+      </div>
+    </article>
+  </template>
 </section>
 {{/layout}}
